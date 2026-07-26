@@ -1,0 +1,21 @@
+# Secrets
+.streamlit/secrets.toml
+
+# Environment variables
+.env
+
+# Generated model artifacts (regenerate via train_model.py)
+model/*.pkl
+
+# Raw dataset (download from Kaggle, don't commit)
+data/*.csv
+
+# Streamlit cache
+.streamlit/cache/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
